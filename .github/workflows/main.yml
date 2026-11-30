@@ -26,7 +26,8 @@ jobs:
     - name: Install dependencies
       run: |
            sudo apt-get clean
-           sudo apt-get install flex bison cmake
+           sudo apt-get update
+           sudo apt-get install -y flex bison cmake
     - name: Set up Python 3.x
       uses: actions/setup-python@v7
       with:
