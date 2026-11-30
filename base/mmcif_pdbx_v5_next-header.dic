@@ -17,7 +17,7 @@ data_mmcif_pdbx.dic
 
     _dictionary.title           mmcif_pdbx.dic
     _dictionary.datablock_id    mmcif_pdbx.dic
-    _dictionary.version         5.427
+    _dictionary.version         5.428
 #
      loop_
     _dictionary_history.version
@@ -3316,4 +3316,10 @@ Changes (ep):
   + Add "RIGAKU HyPix-ED" to _diffrn_detector.type enumeration.
   + Add "XtaLAB Synergy-ED" to _diffrn_source.source
   + Add "GrenADES parallelproc" to _software.name enumeration
+;
+5.428  2026-11-30
+;
+Changes (ep):
+  + Update pdbx_PDB_obsoleted_db_id type to support extended PDB id.
+  + Add "PIMEGA 450D" to _diffrn_detector.type enumeration
 ;

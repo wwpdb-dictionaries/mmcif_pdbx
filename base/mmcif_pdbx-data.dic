@@ -564,7 +564,7 @@ data_mmcif_pdbx-data.dic
 ;              code item types/single words without semi-colon or comma ...
 ;
                pdbx_PDB_obsoleted_db_id   char
-               '[0-9][0-9a-zA-Z]{3}( [0-9][0-9a-zA-Z]{3})*'
+               '([0-9][0-9a-zA-Z]{3}|pdb_[0-9a-z]{8})( ([0-9][0-9a-zA-Z]{3}|pdb_[0-9a-z]{8}))*'
 ;              List of PDB ids for obsoletion - space separated
 ;
 

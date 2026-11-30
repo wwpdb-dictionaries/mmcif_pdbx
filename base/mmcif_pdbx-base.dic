@@ -16,7 +16,7 @@ data_mmcif_pdbx-base.dic
 _pdbx_dictionary_component.datablock_id   mmcif_pdbx-base.dic
 _pdbx_dictionary_component.dictionary_component_id   mmcif_pdbx-base.dic
 _pdbx_dictionary_component.title          "mmCIF/PDBx base dictionary"
-_pdbx_dictionary_component.version        0.55
+_pdbx_dictionary_component.version        0.56
 
 loop_
 _pdbx_dictionary_component_history.dictionary_component_id
@@ -466,6 +466,11 @@ Changes (ep):
   + Add "RIGAKU HyPix-ED" to _diffrn_detector.type enumeration.
   + Add "XtaLAB Synergy-ED" to _diffrn_source.source
   + Add "GrenADES parallelproc" to _software.name enumeration
+;
+mmcif_pdbx-base.dic  0.56  2026-11-30
+;
+Changes (ep):
+  + Add "PIMEGA 450D" to _diffrn_detector.type enumeration
 ;
 
 ###############
@@ -13435,6 +13440,7 @@ save__diffrn_detector.type
       "_diffrn_detector.type"  "OXFORD SAPPHIRE CCD"             CCD
       "_diffrn_detector.type"  "OXFORD TITAN CCD"                CCD
       "_diffrn_detector.type"  PHILLIPS                          .
+      "_diffrn_detector.type"  "PIMEGA 450D"                     PIXEL
       "_diffrn_detector.type"  "PRINCETON 2K"                    .
       "_diffrn_detector.type"  "PSI JUNGFRAU 1M"                 PIXEL
       "_diffrn_detector.type"  "PSI JUNGFRAU 4M"                 PIXEL

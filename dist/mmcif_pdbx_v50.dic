@@ -9,7 +9,7 @@ _datablock.description
 #
 _dictionary.title         mmcif_pdbx.dic
 _dictionary.datablock_id  mmcif_pdbx.dic
-_dictionary.version       5.419
+_dictionary.version       5.420
 #
 loop_
 _dictionary_history.version
@@ -3461,6 +3461,13 @@ Changes (ep):
   + Add "GrenADES parallelproc" to _software.name enumeration
 ;
   
+5.420  2026-11-30  
+;
+Changes (ep):
+  + Update pdbx_PDB_obsoleted_db_id type to support extended PDB id.
+  + Add "PIMEGA 450D" to _diffrn_detector.type enumeration
+;
+  
 #
 loop_
 _sub_category.id
@@ -3786,7 +3793,7 @@ pdbx_related_db_id        char
 ;[][_.:"&<>()/\{}'`~!@#$%A-Za-z0-9*|+-]*
 ;
   "              code item types/single words without semi-colon or comma ..."  
-pdbx_PDB_obsoleted_db_id  char   "[0-9][0-9a-zA-Z]{3}( [0-9][0-9a-zA-Z]{3})*"  "              List of PDB ids for obsoletion - space separated"  
+pdbx_PDB_obsoleted_db_id  char   "([0-9][0-9a-zA-Z]{3}|pdb_[0-9a-z]{8})( ([0-9][0-9a-zA-Z]{3}|pdb_[0-9a-z]{8}))*"  "              List of PDB ids for obsoletion - space separated"  
 positive_int              numb   "[1-9][0-9]*"  "Positive integers (1,2,3,..)"  
 emd_id                    char   EMD-[0-9]{4,}  "EMDB code"  
 pdb_id                    char   ([1-9][A-Z0-9]{3}|pdb_[a-z0-9]{8})  "PDB code (upper cases)"  
@@ -4010,7 +4017,7 @@ _pdbx_dictionary_component.datablock_id
 _pdbx_dictionary_component.dictionary_component_id
 _pdbx_dictionary_component.title
 _pdbx_dictionary_component.version
-mmcif_pdbx-base.dic                     mmcif_pdbx-base.dic                     "mmCIF/PDBx base dictionary"                                 0.55   
+mmcif_pdbx-base.dic                     mmcif_pdbx-base.dic                     "mmCIF/PDBx base dictionary"                                 0.56   
 mmcif_xfel_extensions-v3.dic            mmcif_xfel_extensions-v3.dic            "PDBx/mmCIF XFELDictionary License Extension"                0.0.3  
 mmcif_pdbx_audit_support-extension.dic  mmcif_pdbx_audit_support-extension.dic  "mmCIF/PDBx Audit support extension"                         0.24   
 mmcif_pdbx_sifts.dic                    mmcif_pdbx_sifts.dic                    "PDBx/mmCIF Dictionary Sifts Extension"                      0.0.2  
@@ -4518,6 +4525,12 @@ Changes (ep):
   + Add "RIGAKU HyPix-ED" to _diffrn_detector.type enumeration.
   + Add "XtaLAB Synergy-ED" to _diffrn_source.source
   + Add "GrenADES parallelproc" to _software.name enumeration
+;
+  
+mmcif_pdbx-base.dic                     0.56   2026-11-30  
+;
+Changes (ep):
+  + Add "PIMEGA 450D" to _diffrn_detector.type enumeration
 ;
   
 mmcif_xfel_extensions-v3.dic            0.0.1  2023-05-31  
@@ -22577,6 +22590,7 @@ save__diffrn_detector.type
      "_diffrn_detector.type"  "OXFORD SAPPHIRE CCD"              CCD  
      "_diffrn_detector.type"  "OXFORD TITAN CCD"                 CCD  
      "_diffrn_detector.type"  PHILLIPS                           .  
+     "_diffrn_detector.type"  "PIMEGA 450D"                      PIXEL  
      "_diffrn_detector.type"  "PRINCETON 2K"                     .  
      "_diffrn_detector.type"  "PSI JUNGFRAU 1M"                  PIXEL  
      "_diffrn_detector.type"  "PSI JUNGFRAU 4M"                  PIXEL  

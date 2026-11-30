@@ -15,5 +15,9 @@ def testObsoletedIds(dictionary):
     assert reg.fullmatch("4ujz 4uk0 4uk1 4uk2 4uk3") is not None
     assert reg.fullmatch("1abc") is not None
     assert reg.fullmatch("1ABC") is not None
+    assert reg.fullmatch("pdb_00004hhb") is not None
+    assert reg.fullmatch("pdb_00004Hhb") is None
+    assert reg.fullmatch("PDB_00004hhb") is None
+    assert reg.fullmatch("pdb_00004hhb 1abc pdb_12345678") is not None    
     assert reg.fullmatch("1abccde") is None
     assert reg.fullmatch("emd-1234") is None
